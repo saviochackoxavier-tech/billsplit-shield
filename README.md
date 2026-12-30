@@ -1,4 +1,4 @@
-Markdown# 🛡️ BillSplit Shield — Offline Receipt & Warranty Vault
+🛡️ BillSplit Shield — Offline Receipt & Warranty Vault
 
 [![Live Demo](https://img.shields.io/badge/Deploy-GitHub%20Pages-10b981?style=for-the-badge)](https://saviochackoxavier-tech.github.io/billsplit-shield/)
 [![Zero Backend](https://img.shields.io/badge/Architecture-Single--File%20HTML5-0f172a?style=for-the-badge)](#architecture--structure)
